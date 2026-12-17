@@ -1,8 +1,10 @@
 # Independent Work No. 1: discretionary access control model
 Information Security Risk Management and Compliance, Astana IT University.
 
-    python3 dac.py 27        # variant 27: 5 subjects, 4 objects, random matrix
-    python3 dac.py 27 SEED   # same matrix every run
+    python3 dac.py 7         # variant 7: 9 subjects, 4 objects, random matrix
+    python3 dac.py 7 7       # the matrix used in the report (seed 7)
+    python3 demo.py          # shows the chosen seed and demo plan
+    python3 shoot.py         # terminal screenshots into shots/
     python3 test_dac.py      # checks
 
 Commands after login: `read`, `write`, `grant`, `quit`. Type `exit` at `User:` to stop.
