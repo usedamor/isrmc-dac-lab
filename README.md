@@ -1,5 +1,10 @@
-# Independent Work No. 1: discretionary access control model
-Information Security Risk Management and Compliance, Astana IT University.
+# ISRMC labs
+Information Security Risk Management and Compliance, Astana IT University. Variant 7.
+
+- Independent Work No. 1, discretionary access control model: this folder (below).
+- Independent Work No. 2 (Assignment 2), Bell-LaPadula mandatory access control model: [bell_lapadula/](bell_lapadula/).
+
+## Independent Work No. 1: discretionary access control model
 
     python3 dac.py 7         # variant 7: 9 subjects, 4 objects, random matrix
     python3 dac.py 7 7       # the matrix used in the report (seed 7)
